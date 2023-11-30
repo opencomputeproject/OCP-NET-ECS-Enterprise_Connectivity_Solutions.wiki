@@ -6,17 +6,11 @@ This Project is open to the public and we want to welcome all those who would li
 
 *Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](http://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.*
 
-## Documents
+## OCP ECS Mission
 
-* [ECS Charter](https://drive.google.com/file/d/1VCJREr1FKVz-QAPP04NObVanwl0CwMYV/view?usp=sharing)
-* [OCP Summit 2022 Presentation](https://drive.google.com/file/d/1C3f6vF1gFR4jVq37WJHERowpJZC8-alP/view?usp=sharing)
-* [OCP Tech Talks 2022 Presentation](https://drive.google.com/file/d/1_PLD2TZi1J0s-mzQNZO6rNnLo5caBh8i/view?usp=sharing)
-* [OCP Summit 2021 Presentation](https://drive.google.com/file/d/1GKgCIP2zJx9eWqHd5zhoBlrxBGm1NnIC/view?usp=sharing)
+The goal of the ECS Sub-Project is to standardize open hardware designs and to create an ecosystem of open and commercial software partners to support Enterprise adoption. Some of the recent activity that has lent itself to the Enterprise includes a complete Wi-Fi software stack being developed in the Telecom Infra Project (TIP) community, a complete private 5G/LTE Enterprise 4.0 offering from the Open Networking Foundation (ONF) community, and a new Network Operating System (NOS) called DENT under the Linux Foundation community targeting Enterprise-type use cases. With all of this external community activity underway, coupled with increased customer interest, there are many opportunities for OCP to work on solutions for the Enterprise. These solutions will be developed in conjunction with these other open community partners as well as integrated solutions internally developed within the OCP community.
 
-## Contributions
-
-* [Celestica DS1000 Ethernet Access Switch Hardware Specification](https://www.opencompute.org/documents/ds1000ethernetaccesswitch-docx-pdf)
-* [Celestica DS1000 Design Package](https://drive.google.com/file/d/1OsPD6UUrXjXzogMj2vMrmpsHDquhkbeY/view?usp=sharing)
+As the benefits of disaggregation and open source are being realized by Data Center and Telco customers, it is now time for Enterprise customers to start realizing these benefits as well!
 
 ## Project Leadership
 
@@ -33,20 +27,24 @@ This Project is open to the public and we want to welcome all those who would li
 
 * [Jack Redpath](mailto:jack.redpath@ocproject.net) (Individual)
 
+## Documents
+
+* [ECS Charter](https://drive.google.com/file/d/1VCJREr1FKVz-QAPP04NObVanwl0CwMYV/view?usp=sharing)
+* [OCP Summit 2022 Presentation](https://drive.google.com/file/d/1C3f6vF1gFR4jVq37WJHERowpJZC8-alP/view?usp=sharing)
+* [OCP Tech Talks 2022 Presentation](https://drive.google.com/file/d/1_PLD2TZi1J0s-mzQNZO6rNnLo5caBh8i/view?usp=sharing)
+* [OCP Summit 2021 Presentation](https://drive.google.com/file/d/1GKgCIP2zJx9eWqHd5zhoBlrxBGm1NnIC/view?usp=sharing)
+
+## Contributions
+
+* [Celestica DS1000 Ethernet Access Switch Hardware Specification](https://www.opencompute.org/documents/ds1000ethernetaccesswitch-docx-pdf)
+* [Celestica DS1000 Design Package](https://drive.google.com/file/d/1OsPD6UUrXjXzogMj2vMrmpsHDquhkbeY/view?usp=sharing)
+
 ## Get Involved
 
 * [Mailing List](https://ocp-all.groups.io/g/OCP-ECS)
 * [OCP website](https://www.opencompute.org/projects/enterprise-connectivity-solutions-ecs-incubation)
-* [OCP Calendar](http://opencompute.org/projects/projects-calendar/)
+* [OCP Calendar](https://www.opencompute.org/projects/project-and-steering-meetings-calendar)
 * [Meeting Minutes](https://docs.google.com/document/d/1q8fTlDMQtLT35LIAJNyDC0nnNY-GgVn1RyVkE8ay3s4/edit?usp=sharing) (please add your inputs directly, with your name in parentheses)
-
-------------------------------------------------------------------------
-
-## OCP ECS Mission
-
-The goal of the ECS Sub-Project is to standardize open hardware designs and to create an ecosystem of open and commercial software partners to support Enterprise adoption. Some of the recent activity that has lent itself to the Enterprise includes a complete Wi-Fi software stack being developed in the Telecom Infra Project (TIP) community, a complete private 5G/LTE Enterprise 4.0 offering from the Open Networking Foundation (ONF) community, and a new Network Operating System (NOS) called DENT under the Linux Foundation community targeting Enterprise-type use cases. With all of this external community activity underway, coupled with increased customer interest, there are many opportunities for OCP to work on solutions for the Enterprise. These solutions will be developed in conjunction with these other open community partners as well as integrated solutions internally developed within the OCP community.
-
-As the benefits of disaggregation and open source are being realized by Data Center and Telco customers, it is now time for Enterprise customers to start realizing these benefits as well!
 
 ## Upcoming call
 
