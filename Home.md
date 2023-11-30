@@ -1,4 +1,4 @@
-![OCP-ECS_logo](https://github.com/opencomputeproject/OCP-NET-ECS-Enterprise_Connectivity_Solutions/assets/111308254/2aa0fbb4-2bb5-491f-8023-7fcaef093632)
+<img src="https://github.com/opencomputeproject/OCP-NET-ECS-Enterprise_Connectivity_Solutions/assets/111308254/2aa0fbb4-2bb5-491f-8023-7fcaef093632" width="125" alt="Enterprise Connectivity Solutions (ECS) logo" />
 
 # Welcome to the OCP **Enterprise Connectivity Solutions (ECS)** Sub-Project WIKI!
 
